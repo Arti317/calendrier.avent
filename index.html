@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Calendrier de l'Avent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+
+        <header class="header">
+            <div class="title-container">
+                <h1>
+                    🎄 Mon Calendrier de l'Avent
+                </h1>
+
+                <p class="subtitle">
+                    24 jours pour se découvrir encore plus... ❤️
+                </p>
+            </div>
+        </header>
+
+        <section class="countdown-card">
+            <p class="countdown-label">
+                🕐 Révélation du jour dans :
+            </p>
+
+            <div id="countdown">
+                02 : 14 : 37
+            </div>
+
+            <p id="reveal-message">
+                🔒 Révélation à 20h00
+            </p>
+        </section>
+
+        <section class="calendar-section">
+            <h2>🎁 Mon calendrier</h2>
+
+            <div class="calendar-grid">
+                <button class="day-card" data-day="1">
+                    <span class="day-number">1</span>
+                    <span class="day-icon">🎁</span>
+                </button>
+
+                <button class="day-card locked" data-day="2">
+                    <span class="day-number">2</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="3">
+                    <span class="day-number">3</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="4">
+                    <span class="day-number">4</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="5">
+                    <span class="day-number">5</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="6">
+                    <span class="day-number">6</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="7">
+                    <span class="day-number">7</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="8">
+                    <span class="day-number">8</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="9">
+                    <span class="day-number">9</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="10">
+                    <span class="day-number">10</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="11">
+                    <span class="day-number">11</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="12">
+                    <span class="day-number">12</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="13">
+                    <span class="day-number">13</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="14">
+                    <span class="day-number">14</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="15">
+                    <span class="day-number">15</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="16">
+                    <span class="day-number">16</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="17">
+                    <span class="day-number">17</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="18">
+                    <span class="day-number">18</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="19">
+                    <span class="day-number">19</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="20">
+                    <span class="day-number">20</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="21">
+                    <span class="day-number">21</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="22">
+                    <span class="day-number">22</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="23">
+                    <span class="day-number">23</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+
+                <button class="day-card locked" data-day="24">
+                    <span class="day-number">24</span>
+                    <span class="day-icon">🔒</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="question-section">
+            <div class="question-card">
+                <div class="question-header">
+                    <span class="question-icon">🎁</span>
+
+                    <h2>Question du jour</h2>
+                </div>
+
+                <p id="question-text">
+                    Quelle a été ta première impression de moi ?
+                </p>
+            </div>
+        
+            <div class="answer-area">
+                <textarea
+                    id="answer-input"
+                    placeholder="Écris ta réponse ici..."
+                    rows="5"
+                ></textarea>
+
+            <button id="submit-answer" class="submit-button">
+                ✈️ Envoyer ma réponse
+            </button>
+            </div>
+
+            <div class="reveal-status">
+                <p id="reveal-status-text">
+                    🔒 Révélation à 20h00
+                </p>
+            </div>
+
+            <div class="personal-message">
+                <p>
+                    Hâte de découvrir tes réponses...
+                <span>❤️</span>
+                </p>
+            </div>
+        </section>
+
+        <section id="responses" class="responses-section">
+            <h2>✨ Vos réponses</h2>
+                <div class="response-card">
+                    <h3>Ta réponse</h3>
+
+                    <p id="my-response">
+                        Réponse non disponible.
+                    </p>
+                </div>
+
+                <div class="response-card">
+                    <h3>Sa réponse</h3>
+
+                    <p id="other-response">
+                        Réponse non disponible.
+                    </p>
+                </div>
+        </section>
+        
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
